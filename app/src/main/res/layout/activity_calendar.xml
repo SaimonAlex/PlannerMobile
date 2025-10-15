@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/btnDay"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp"
+            android:gravity="center"
+            android:text="День"
+            android:textSize="12sp"
+            android:textAllCaps="false"
+            android:padding="4dp"
+            android:background="@drawable/button_period_selector"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:id="@+id/btnWeek"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp"
+            android:gravity="center"
+            android:text="Неделя"
+            android:textSize="12sp"
+            android:textAllCaps="false"
+            android:padding="4dp"
+            android:background="@drawable/button_period_selector"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:id="@+id/btnMonth"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp"
+            android:gravity="center"
+            android:text="Месяц"
+            android:textSize="12sp"
+            android:textAllCaps="false"
+            android:padding="4dp"
+            android:background="@drawable/button_period_selector"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:id="@+id/btnYear"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="8dp"
+            android:gravity="center"
+            android:text="Год"
+            android:textSize="12sp"
+            android:textAllCaps="false"
+            android:padding="4dp"
+            android:background="@drawable/button_period_selector"
+            android:stateListAnimator="@null" />
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Выберите дату:"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp" />
+
+    <DatePicker
+        android:id="@+id/datePicker"
+        android:layout_width="394dp"
+        android:layout_height="430dp"
+        android:layout_marginBottom="16dp" />
+
+
+    <TextView
+        android:id="@+id/tvEventsTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="События на выбранную дату:"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/eventsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="4dp" />
+
+    </androidx.core.widget.NestedScrollView>
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone" />
+
+</LinearLayout>

@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Planner App</string>
+    <string name="login">Вход</string>
+    <string name="register">Регистрация</string>
+    <string name="email">Email</string>
+    <string name="password">Пароль</string>
+    <string name="confirm_password">Подтвердите пароль</string>
+    <string name="notes">Заметки</string>
+    <string name="habits">Привычки</string>
+    <string name="calendar">Календарь</string>
+    <string name="admin">Админка</string>
+    <string name="logout">Выйти</string>
+    <string name="create_note">Создать заметку</string>
+    <string name="create_habit">Создать привычку</string>
+    <string name="title">Заголовок</string>
+    <string name="content">Содержание</string>
+    <string name="date">Дата</string>
+    <string name="importance">Важность</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+</resources>
